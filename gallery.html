@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Book Haven — Books</title>
+</head>
+<body>
+  <header>
+    <a href="index.html" aria-label="Home">
+      <img src="assets/logo.png" alt="Book Haven Bookstore logo" width="60" height="60" />
+    </a>
+    <h1>Books</h1>
+    <nav aria-label="Primary">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="gallery.html" aria-current="page">Books</a></li>
+        <li><a href="events.html">Events</a></li>
+        <li><a href="about.html">About & Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h2>Browse Our Catalog</h2>
+
+    <table>
+      <caption>Featured Titles</caption>
+      <thead>
+        <tr>
+          <th scope="col">Book</th>
+          <th scope="col">Details</th>
+          <th scope="col">Action</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>
+            <figure>
+              <img src="assets/books/book1.jpg" alt="Winds of Time book cover" width="160" />
+              <figcaption>Winds of Time</figcaption>
+            </figure>
+          </td>
+          <td>
+            <p><strong>Author:</strong> A. Rivera</p>
+            <p><strong>Genre:</strong> Fantasy</p>
+            <p>An epic journey through shifting eras and destinies.</p>
+          </td>
+          <td>
+            <button type="button" aria-label="Add Winds of Time to cart">Add to Cart</button>
+          </td>
+        </tr>
+
+        <tr>
+          <td>
+            <figure>
+              <img src="assets/books/book2.jpg" alt="City of Echoes book cover" width="160" />
+              <figcaption>City of Echoes</figcaption>
+            </figure>
+          </td>
+          <td>
+            <p><strong>Author:</strong> K. Liu</p>
+            <p><strong>Genre:</strong> Mystery</p>
+            <p>A detective uncovers memories hidden in the urban labyrinth.</p>
+          </td>
+          <td>
+            <button type="button" aria-label="Add City of Echoes to cart">Add to Cart</button>
+          </td>
+        </tr>
+
+        <tr>
+          <td>
+            <figure>
+              <img src="assets/books/book3.jpg" alt="The Quiet Grove book cover" width="160" />
+              <figcaption>The Quiet Grove</figcaption>
+            </figure>
+          </td>
+          <td>
+            <p><strong>Author:</strong> M. Darzi</p>
+            <p><strong>Genre:</strong> Literary</p>
+            <p>A reflective tale about home, loss, and renewal.</p>
+          </td>
+          <td>
+            <button type="button" aria-label="Add The Quiet Grove to cart">Add to Cart</button>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+  </main>
+
+  <footer>
+    <p>&copy; <span id="year">2025</span> Book Haven Bookstore</p>
+  </footer>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>

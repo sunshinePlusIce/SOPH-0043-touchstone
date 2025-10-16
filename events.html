@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Book Haven — Events</title>
+</head>
+<body>
+  <header>
+    <a href="index.html" aria-label="Home">
+      <img src="assets/logo.png" alt="Book Haven Bookstore logo" width="60" height="60" />
+    </a>
+    <h1>Events</h1>
+    <nav aria-label="Primary">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="gallery.html">Books</a></li>
+        <li><a href="events.html" aria-current="page">Events</a></li>
+        <li><a href="about.html">About & Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section aria-labelledby="upcoming">
+      <h2 id="upcoming">Upcoming Events</h2>
+
+      <article>
+        <h3>Local Author Night</h3>
+        <p><strong>Date:</strong> Nov 12, 7:00 PM</p>
+        <p>Meet three local authors and hear short readings from their latest releases.</p>
+        <a href="about.html#contact">Register</a>
+      </article>
+
+      <hr />
+
+      <article>
+        <h3>Community Book Club — “The Quiet Grove”</h3>
+        <p><strong>Date:</strong> Nov 26, 6:00 PM</p>
+        <p>Join our monthly discussion group. New members welcome!</p>
+        <a href="about.html#contact">Join the Club</a>
+      </article>
+
+      <hr />
+
+      <article>
+        <h3>Holiday Children’s Storytime</h3>
+        <p><strong>Date:</strong> Dec 7, 10:30 AM</p>
+        <p>Family-friendly stories and cocoa. Space is limited.</p>
+        <a href="about.html#contact">Save a Spot</a>
+      </article>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; <span id="year">2025</span> Book Haven Bookstore</p>
+  </footer>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>

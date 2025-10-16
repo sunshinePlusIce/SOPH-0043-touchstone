@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Book Haven Bookstore — Home</title>
+</head>
+<body>
+  <header>
+    <a href="index.html" aria-label="Book Haven Bookstore Home">
+      <img src="assets/logo.png" alt="Book Haven Bookstore logo" width="72" height="72" />
+    </a>
+    <h1>Book Haven Bookstore</h1>
+    <nav aria-label="Primary">
+      <ul>
+        <li><a href="index.html" aria-current="page">Home</a></li>
+        <li><a href="gallery.html">Books</a></li>
+        <li><a href="events.html">Events</a></li>
+        <li><a href="about.html">About & Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <h2>Welcome to Your Next Favorite Read</h2>
+      <p>
+        Book Haven is a community bookstore offering a curated selection across genres,
+        plus clubs, signings, and local author spotlights.
+      </p>
+    </section>
+
+    <section>
+      <h2>Featured Books</h2>
+      <ul>
+        <li>
+          <img src="assets/books/book1.jpg" alt="Cover of 'Winds of Time' by A. Rivera" width="140" />
+          <p><strong>Winds of Time</strong> — A. Rivera</p>
+          <a href="gallery.html">Browse & Add to Cart</a>
+        </li>
+        <li>
+          <img src="assets/books/book2.jpg" alt="Cover of 'City of Echoes' by K. Liu" width="140" />
+          <p><strong>City of Echoes</strong> — K. Liu</p>
+          <a href="gallery.html">Browse & Add to Cart</a>
+        </li>
+        <li>
+          <img src="assets/books/book3.jpg" alt="Cover of 'The Quiet Grove' by M. Darzi" width="140" />
+          <p><strong>The Quiet Grove</strong> — M. Darzi</p>
+          <a href="gallery.html">Browse & Add to Cart</a>
+        </li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Visit Us</h2>
+      <p>
+        123 Library Lane, Reading City • (555) 010-BOOK •
+        <a href="about.html#contact">Contact us</a>
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; <span id="year">2025</span> Book Haven Bookstore. All rights reserved.</p>
+  </footer>
+
+  <script>
+    // keep footer year current without needing CSS/JS elsewhere
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

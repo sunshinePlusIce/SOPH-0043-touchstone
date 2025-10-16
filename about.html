@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Book Haven — About & Contact</title>
+</head>
+<body>
+  <header>
+    <a href="index.html" aria-label="Home">
+      <img src="assets/logo.png" alt="Book Haven Bookstore logo" width="60" height="60" />
+    </a>
+    <h1>About Us & Contact</h1>
+    <nav aria-label="Primary">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="gallery.html">Books</a></li>
+        <li><a href="events.html">Events</a></li>
+        <li><a href="about.html" aria-current="page">About & Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section aria-labelledby="about">
+      <h2 id="about">Our Story</h2>
+      <p>
+        Book Haven is an independent bookstore dedicated to connecting readers with stories
+        that inspire. We host clubs, author talks, and community programs.
+      </p>
+    </section>
+
+    <section id="contact" aria-labelledby="contact-heading">
+      <h2 id="contact-heading">Contact & Custom Orders</h2>
+      <p>Use the form to send feedback or place a custom order request.</p>
+
+      <form action="#" method="post">
+        <fieldset>
+          <legend>Your Information</legend>
+          <label for="name">Full Name</label><br />
+          <input id="name" name="name" type="text" required /><br /><br />
+
+          <label for="email">Email</label><br />
+          <input id="email" name="email" type="email" required /><br /><br />
+        </fieldset>
+
+        <fieldset>
+          <legend>Request Type</legend>
+          <label for="type">Choose one</label><br />
+          <select id="type" name="type" required>
+            <option value="">-- Select --</option>
+            <option value="feedback">General Feedback</option>
+            <option value="custom">Custom Order</option>
+            <option value="question">Question</option>
+          </select><br /><br />
+        </fieldset>
+
+        <fieldset>
+          <legend>Custom Order Details (optional)</legend>
+          <label for="title">Book Title</label><br />
+          <input id="title" name="title" type="text" placeholder="Exact title (if known)" /><br /><br />
+
+          <label for="author">Author</label><br />
+          <input id="author" name="author" type="text" placeholder="Author name" /><br /><br />
+
+          <label for="qty">Quantity</label><br />
+          <input id="qty" name="qty" type="number" min="1" step="1" /><br /><br />
+        </fieldset>
+
+        <fieldset>
+          <legend>Your Message</legend>
+          <label for="message">Details</label><br />
+          <textarea id="message" name="message" rows="6" required></textarea><br /><br />
+        </fieldset>
+
+        <button type="submit">Submit</button>
+        <button type="reset">Clear</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; <span id="year">2025</span> Book Haven Bookstore • 123 Library Lane • (555) 010-BOOK</p>
+  </footer>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
